@@ -1,0 +1,1 @@
+from streamlit import write, title, sidebar, markdown, button, success title("Kasir Pintar Toko Buku Tere Liye") sidebar.markdown("Menu: Manajemen Buku | Transaksi | Laporan") success("Siap dipakai!")
